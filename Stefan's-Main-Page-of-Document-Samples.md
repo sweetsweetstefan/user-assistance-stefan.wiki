@@ -8,4 +8,4 @@ Here is my documentation.
 
 ![This is a bird](https://github.com/sweetsweetstefan/user-assistance-stefan/blob/main/rufous-5111260_640.jpg)
 
-[Stefan Eguizabal](mailto:seguizabal@cloudops.com)
+[seguizabal@cloudops.com](mailto:seguizabal@cloudops.com)
