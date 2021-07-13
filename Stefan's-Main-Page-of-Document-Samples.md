@@ -39,5 +39,4 @@ We are going to use your phone to figure out how much money the coffee and sandw
    - A one-sentence summary
    - A procedure to access + start the app
    - A brief explanation of how to enter numbers and apply operators
-   - Examples of addition, subtraction, multiplication, division
-   - Example of other operators?
+   - Examples of addition, subtraction, multiplication, division, entering negative numbers, and the AC button
