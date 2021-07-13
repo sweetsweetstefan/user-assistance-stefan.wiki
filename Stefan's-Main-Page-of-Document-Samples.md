@@ -24,3 +24,20 @@ We are going to use your phone to figure out how much money the coffee and sandw
 1. After you tap the equals button, the calculator will give you the final price of the coffee plus the sandwich.
 1. That's it!
 
+# Section 86
+
+1. Who am I writing for?  My target user is a beginner, like my grandmother.
+1. What information does my user need?
+   - How to access the app (search)
+   - How to start the app (tap)
+   - How to operate the app
+   - Examples of operations with the app
+1. I am going to use standard CloudOps style.
+1. I am going to develop a knowledge base article deliverable.
+1. I shall create my instructions using GitHub pages.
+1. I shall structure my content in the following way:
+   - A one-sentence summary
+   - A procedure to access + start the app
+   - A brief explanation of how to enter numbers and apply operators
+   - Examples of addition, subtraction, multiplication, division
+   - Example of other operators?
